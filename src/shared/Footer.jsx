@@ -4,7 +4,7 @@ import { Link } from "react-router";
 const links = [
   { to: "/", label: "Home" },
   { to: "/food", label: "Food" },
-  { to: "/drink", label: "Drinks" },
+  { to: "/drinks", label: "Drinks" },
   { to: "/login", label: "Sign In" },
 ];
 

@@ -20,7 +20,7 @@ export default function Hero() {
               Explore Food
             </Link>
             <Link
-              to="/drink"
+              to="/drinks"
               className="inline-flex min-h-11 flex-1 items-center justify-center rounded-lg border border-orange-700 px-4 py-2.5 font-medium text-orange-700 transition hover:bg-orange-700 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-700 sm:flex-none sm:px-6 sm:py-3"
             >
               Explore Drinks

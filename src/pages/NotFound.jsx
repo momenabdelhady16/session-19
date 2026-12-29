@@ -24,7 +24,7 @@ export default function NotFound() {
           Food Menu
         </Link>
         <Link
-          to="/drink"
+          to="/drinks"
           className="inline-flex min-h-11 items-center justify-center rounded-lg border border-orange-700 px-6 py-3 font-medium text-orange-700 transition hover:bg-orange-700 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-700"
         >
           Drinks Menu

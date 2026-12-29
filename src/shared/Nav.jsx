@@ -1,10 +1,10 @@
 import { useState } from "react"; 
-import { NavLink } from "react-router";
+import { NavLink,Link } from "react-router";
 
 const links = [
   { to: "/", label: "Home" },
   { to: "/food", label: "Food" },
-  { to: "/drink", label: "Drinks" },
+  { to: "/drinks", label: "Drinks" },
   { to: "/login", label: "Sign In" },
 ];
 
@@ -14,12 +14,12 @@ export default function Nav() {
   return (
     <header className="sticky top-0 z-50 bg-white shadow">
       <nav className="relative mx-auto flex max-w-6xl items-center justify-between gap-2 px-4 py-1.5">
-        <NavLink
+        <Link
           to="/"
           className="flex min-h-11 items-center gap-1 whitespace-nowrap py-2 text-xl md:text-2xl lg:text-4xl font-bold text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-700 sm:gap-1.5 sm:text-xl"
         >
           Baladi Kitchen
-        </NavLink>
+        </Link>
 
         <button
           type="button"
