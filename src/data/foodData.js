@@ -341,5 +341,5 @@ export const foodOffers = foodCatalog
     oldPrice: item.price,
     price: Math.round(item.price * (1 - item.discount / 100)),
     discount: `${item.discount}%`,
-    to: `/food?category=${item.category}`,
+    to: `/food/${item.category}`,
   }));

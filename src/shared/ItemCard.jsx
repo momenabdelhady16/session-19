@@ -5,7 +5,7 @@ export default function ItemCard({ item }) {
     : item.price;
 
   return (
-    <div className="flex items-start justify-between gap-4 rounded-xl border border-gray-100 bg-white px-4 py-3.5 shadow-sm transition hover:shadow-md">
+    <div className="flex items-start justify-between gap-4 min-h-30 rounded-xl border border-gray-100 bg-white px-4 py-3.5 shadow-sm transition hover:shadow-md">
       <div className="min-w-0 flex-1">
         <div className="flex flex-wrap items-center gap-2">
           <h2 className="text-base font-semibold text-gray-800">{item.name}</h2>

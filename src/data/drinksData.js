@@ -348,5 +348,5 @@ export const drinkOffers = drinksCatalog
     oldPrice: item.price,
     price: Math.round(item.price * (1 - item.discount / 100)),
     discount: `${item.discount}%`,
-    to: `/drink?category=${item.category}`,
+    to: `/drinks/${item.category}`,
   }));

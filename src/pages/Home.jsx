@@ -15,7 +15,7 @@ export default function Home() {
       <OffersSection
         title="Current Drinks Offers"
         offers={drinkOffers}
-        viewAllTo="/drink"
+        viewAllTo="/drinks"
         viewAllLabel="View Full Drinks Menu"
       />
     </main>
